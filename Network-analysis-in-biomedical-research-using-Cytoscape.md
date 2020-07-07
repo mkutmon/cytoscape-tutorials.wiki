@@ -43,4 +43,3 @@
 * (Optional: Getting started with the Cytoscape Automation - programming skills required)
 
 Additional tutorials can be found here: [Cytoscape tutorials](https://github.com/cytoscape/cytoscape-tutorials/wiki)
-
