@@ -22,8 +22,8 @@
 
 # Introduction
 
-You can find the introduction slides [here](http://mkutmon.github.io/cytoscape-tutorials/presentations/2020-MaCSBio-Science-Days.html).
-The session will also be recorded and the video will be linked from here as soon as possible. 
+* You can find the introduction slides [here](http://mkutmon.github.io/cytoscape-tutorials/presentations/2020-MaCSBio-Science-Days.html).
+* The session will also be recorded and the video will be linked from here as soon as possible. 
 
 ***
 
