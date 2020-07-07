@@ -37,4 +37,10 @@
 
 # Hands-on session
 
+* Quick tour of Cytoscape (demo - walk along)
+* PPI network topological analysis and visualization
+* Pathway extension with regulatory information
+* (Optional: Getting started with the Cytoscape Automation - programming skills required)
+
+Additional tutorials can be found here: [Cytoscape tutorials](https://github.com/cytoscape/cytoscape-tutorials/wiki)
 
