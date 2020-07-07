@@ -1,0 +1,1 @@
+Workshop is based on material from [https://github.com/cytoscape/cytoscape-tutorials/wiki](https://github.com/cytoscape/cytoscape-tutorials/wiki).
