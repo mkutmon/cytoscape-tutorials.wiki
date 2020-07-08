@@ -6,7 +6,7 @@
 
 * [Organization](#Organization)
 * [Introduction](#Introduction)
-* [Installation](#Installation-instructions)
+* [Installation instructions](#Installation-instructions)
 * [Hands-on session](#Hands-on-session)
 
 ***
