@@ -6,7 +6,7 @@
 
 * [Organization](#Organization)
 * [Introduction](#Introduction)
-* [Installation](#Installation)
+* [Installation](#Installation-instructions)
 * [Hands-on session](#Hands-on-session)
 
 ***
@@ -27,7 +27,7 @@
 
 ***
 
-# Installation
+# Installation instructions
 
 If you want to participate in the hands-on session of the workshop, please install Cytoscape. In the second part, you will work on a couple of exercises to learn how to use Cytoscape. 
 * Go to [www.cytoscape.org](https://cytoscape.org/)
