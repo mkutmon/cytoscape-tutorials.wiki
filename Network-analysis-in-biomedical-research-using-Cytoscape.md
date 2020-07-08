@@ -38,7 +38,7 @@
 # Hands-on session
 
 1. Quick tour of Cytoscape (demo - walk along)
-2. PPI network topological analysis and visualization
+2. Network topological analysis and visualization of protein-protein interaction networks
 3. Pathway extension with regulatory information
 4. (Optional: Getting started with the Cytoscape Automation - programming skills required)
 
