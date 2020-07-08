@@ -13,7 +13,7 @@
 
 # Organization
 
-* **MaCSBio Science Days 2020**, Thursday 9 July 2020
+* [**MaCSBio Science Days 2020**](https://www.maastrichtuniversity.nl/events/macsbio-science-days-2020), Thursday 9 July 2020
 * **Workshop 2**: Network analysis in biomedical research using Cytoscape
 * **Organization**: Martina Summer-Kutmon<br/>Assistant professor at Maastricht University<br/>Maastricht Centre for Systems Biology (MaCSBio)<br/>Department of Bioinformatics - BiGCaT
 * https://www.maastrichtuniversity.nl/martina.kutmon
