@@ -11,7 +11,7 @@
     * Click on Select None to disable all columns.
     * Click only on the GeneName column header and set this column as the Source Node column (green circle).
     * Click OK. You’ll see a warning about no edges, but that’s OK. This will create a grid of 1023 unconnected nodes, where each node represents a gene.
-![](https://github.com/mkutmon/cytoscape-tutorials/blob/gh-pages/assets/images/e2_import.png?raw=true =250x)
+![](https://github.com/mkutmon/cytoscape-tutorials/blob/gh-pages/assets/images/e2_import.png?raw=true)
 
 * Add data to our nodes
   * Open the file again, but now use File → Import → Table from File... This will bring up the Import Columns From Table dialog.
