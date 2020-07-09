@@ -22,7 +22,7 @@ Using the complement activation pathway, you will learn how pathways can be used
 * Go to "Apps → CyTargetLinker → Extend network"
 * Fill in the following settings (for the "Select Link Sets" browse to the **folder** in which you downloaded the DrugBank file). 
 
-<img src="https://github.com/mkutmon/cytoscape-tutorials/blob/gh-pages/assets/images/e3-ctl.PNG?raw=true" width="500" align="center"/>
+<img src="https://github.com/mkutmon/cytoscape-tutorials/blob/gh-pages/assets/images/e3_ctl.PNG?raw=true" width="500" align="center"/>
 
 * Select to import only the DrugBank_v5.1.0.xgmml file.
 * The resulting network contains 65 nodes and 167 links. 26 drugs (purple) and 108 drug-target interactions were added. 
