@@ -61,10 +61,10 @@ In this step, we’ll change the style of the network to also show the degree an
 
 * **Disable structure image.** STRING provides some nice images of the 3D structure of the proteins, but we need to disable those to be able to see our expression values clearly. Disable the images by going to Apps → STRING → Don’t show structure images. Also disable the STRING glass ball effect. 
 * **Create color gradient for expression data.** To show the expression data, go the Style tab of the Control Panel and click on the middle square (Map.) of the three Fill Color controls. Set the Column to "log2FC" and set the Mapping Type to "Continuous Mapping". Double-click on the gradient to show the Continuous Mapping Editor. The default gradient is a Blue/Red color gradient, with blue representing underexpressed genes and red representing overexpressed genes. We only want to change the min and max values (Set Min and Max...) and select -5 and 5. 
-* **Lock node width and height.** By default, the stringApp provides separate values for Node Width and Node Height. In our case, we just want to lock them to be the same so we only have to modify the Node Size. The Lock node width and height is a checkbox at the bottom of the Node tab in the Style tab of the Control Panel. Make sure that it’s checked.
 
 <img src="https://github.com/mkutmon/cytoscape-tutorials/blob/gh-pages/assets/images/e2-gradient.PNG?raw=true" width="500" align="center"/>
 
+* **Lock node width and height.** By default, the stringApp provides separate values for Node Width and Node Height. In our case, we just want to lock them to be the same so we only have to modify the Node Size. The Lock node width and height is a checkbox at the bottom of the Node tab in the Style tab of the Control Panel. Make sure that it’s checked.
 * **Set the default node size.** Click on the leftmost (Def.) box next to Size. Set the default size to "30.0".
 * **Map degree to node size.** Click on the middle (Map.) box next to Size. Choose "Degree" for the Column and "Continuous Mapping" for the Mapping Type. Then double-click on the ramp that appears to bring up the Continuous Mapping Editor. Click on the leftmost triangle and set the Node Size to "30". Then click on the right-most triangle and set the Node Size to "80". Then check OK.
 
