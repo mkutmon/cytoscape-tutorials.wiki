@@ -64,7 +64,7 @@ In this step, we’ll change the style of the network to also show the degree an
 * **Set the default node size.** Click on the leftmost (Def.) box next to Size. Set the default size to "30.0".
 * **Map degree to node size.** Click on the middle (Map.) box next to Size. Choose "Degree" for the Column and "Continuous Mapping" for the Mapping Type. Then double-click on the ramp that appears to bring up the Continuous Mapping Editor. Click on the leftmost triangle and set the Node Size to "30". Then click on the right-most triangle and set the Node Size to "80". Then check OK.
 
-![](https://github.com/mkutmon/cytoscape-tutorials/blob/gh-pages/assets/images/e2_node-size.png?raw=true)
+![](https://github.com/mkutmon/cytoscape-tutorials/blob/gh-pages/assets/images/e2_nodesize.png?raw=true)
 
 ## Step 6: Examine the network.
 * Where are the up-regulated and down-regulated genes in the network? Do they cluster together? 
