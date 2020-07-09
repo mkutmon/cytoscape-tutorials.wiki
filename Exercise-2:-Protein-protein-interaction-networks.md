@@ -1,3 +1,5 @@
+In this exercise, we will create a protein-protein interaction (PPI) network from the STRING database. As input, we will use a lung cancer dataset from TCGA and we will focus on very strongly up- and down-regulated genes (abs. log2FC > 3). We will investigate the network topology and visualize the degree and the log2FC on the nodes in the network for interpretation.
+
 ## Setup
 
 * Start Cytoscape
