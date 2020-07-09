@@ -8,3 +8,5 @@ There are a few R vignette's that come close to example 1 and 2:
 * [WikiPathways and Cytoscape](https://cytoscape.org/cytoscape-automation/for-scripters/R/notebooks/rWikiPathways-and-RCy3.nb.html)
 * [Pathway analysis in R](https://bioconductor.org/packages/release/bioc/vignettes/rWikiPathways/inst/doc/Pathway-Analysis.html)
 * [Network extension with CyTargetLinker](https://github.com/CyTargetLinker/cytargetlinker-automation/blob/master/R-automation/UseCase1/UseCase1.Rmd)
+
+**Feel free to explore the material and ask questions!**
