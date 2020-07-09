@@ -43,7 +43,7 @@ We’ll use the **Filter** tab in the Control Panel to find the strongly changed
 * **Set STRING search parameters.** Next to the text field is a menu with a list of options. Change the Confidence (score) cutoff to 0.8 and the Maximum additional interactors to 0. This will get only high quality results (80% confidence) and add no extra proteins to the network.
 * **Create the network.** Click on the search icon (magnifying glass) to load the network. The network should appear similar to the figure below.
 
-<img src="https://github.com/mkutmon/cytoscape-tutorials/blob/gh-pages/assets/images/e2_network.PNG?raw=true" width="500" align="center"/>
+<img src="https://github.com/mkutmon/cytoscape-tutorials/blob/gh-pages/assets/images/e2_network1.PNG?raw=true" width="500" align="center"/>
 
 ## Step 4: Topological analysis
 * Go to Tools → Analyze network and analyze the network as an undirected graph (do not select the checkbox in the dialog that pops up).
