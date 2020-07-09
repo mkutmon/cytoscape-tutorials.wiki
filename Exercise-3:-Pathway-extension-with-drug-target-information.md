@@ -39,7 +39,7 @@ Using the complement activation pathway, you will learn how pathways can be used
 * **Create color gradient for expression data.** To show the expression data, go the Style tab of the Control Panel and click on the middle square (Map.) of the three Fill Color controls. Set the Column to "log2FC" and set the Mapping Type to "Continuous Mapping". Double-click on the gradient to show the Continuous Mapping Editor. The default gradient is a Blue/Red color gradient, with blue representing underexpressed genes and red representing overexpressed genes.
 * To still see which nodes are drug nodes, create a mapping for the Shape attribute. Select the CTL.Type column and select a Discrete Mapping Type. Double click on the column next to drug and change the shape to a diamond shape.
  
-<img src="https://github.com/mkutmon/cytoscape-tutorials/blob/gh-pages/assets/images/e3-shape.PNG?raw=true" width="300" align="center"/>
+<img src="https://github.com/mkutmon/cytoscape-tutorials/blob/gh-pages/assets/images/e3_shape.PNG?raw=true" width="300" align="center"/>
 
 ## Step 7: Examine the network.
 * Are the genes in the complement activation pathway up- or down-regulated?
