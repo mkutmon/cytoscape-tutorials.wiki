@@ -18,7 +18,7 @@ Using the complement activation pathway, you will learn how pathways can be used
 
 ## Step 2: Extend network with drug-target interactions
 
-* Download the DrugBank linkset (v5.2.0). Remember in which folder you downloaded the file.
+* Download the [DrugBank linkset (v5.2.0)](https://surfdrive.surf.nl/files/index.php/s/YjLaQzj0zRxmZX0). Remember in which folder you downloaded the file.
 * Go to "Apps → CyTargetLinker → Extend network"
 * Fill in the following settings (for the "Select Link Sets" browse to the **folder** in which you downloaded the DrugBank file). 
 
