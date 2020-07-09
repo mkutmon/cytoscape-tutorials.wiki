@@ -41,6 +41,6 @@ If you want to participate in the hands-on session of the workshop, please insta
 1. Quick tour of Cytoscape (demo - walk along)
 2. [Network topological analysis and visualization of protein-protein interaction networks](https://github.com/mkutmon/cytoscape-tutorials/wiki/Exercise-2:-Protein-protein-interaction-networks)
 3. [Pathway extension with regulatory information](https://github.com/mkutmon/cytoscape-tutorials/wiki/Exercise-3:-Pathway-extension-with-drug-target-information)
-4. (Optional: Getting started with the Cytoscape Automation - programming skills required)
+4. [(Optional: Getting started with the Cytoscape Automation - programming skills required)](https://github.com/mkutmon/cytoscape-tutorials/wiki/Optional:-Automation)
 
 Additional tutorials can be found here: [Cytoscape tutorials](https://github.com/cytoscape/cytoscape-tutorials/wiki)
